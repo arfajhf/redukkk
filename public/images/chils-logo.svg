@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 324" role="img" aria-labelledby="title">
+    <title id="title">Chils</title>
+    <rect width="600" height="324" fill="none"/>
+    <g fill="none" stroke="#cf7fa7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="300" cy="112" r="95" stroke-width="13"/>
+        <circle cx="300" cy="112" r="35" stroke-width="13"/>
+        <path d="M299 18c-44 3-81 27-104 60 22-18 59-32 104-17 25 8 44 26 56 51" stroke-width="13"/>
+        <path d="M300 207c-42-3-79-23-101-55 20 16 49 28 86 22 35-6 59-29 72-62" stroke-width="13"/>
+        <path d="M337 112h58" stroke-width="13"/>
+        <path d="M394 87v50" stroke-width="13"/>
+    </g>
+    <text x="300" y="286"
+          text-anchor="middle"
+          fill="#cf7fa7"
+          stroke="#cf7fa7"
+          stroke-width="3"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="78"
+          font-weight="900"
+          letter-spacing="3">Chils</text>
+</svg>
